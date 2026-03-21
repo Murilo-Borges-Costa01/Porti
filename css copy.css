@@ -1,0 +1,303 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+     background-color: #050016;
+}
+/* Resnsividade */
+* {
+    box-sizing: border-box;
+}
+@media (max-width: 768px) {
+    .sobreMim {
+        flex-direction: column; /* empilha */
+        align-items: center;
+    }
+
+    .texto {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .foto {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .foto1 {
+        width: 200px;
+        height: 200px;
+    }
+}
+.projetos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .caixa {
+        width: 45%;
+    }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .caixa {
+        width: 100%;
+        height: 180px;
+    }
+}
+@media (max-width: 600px) {
+    .area-botoes {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btn {
+        width: 80%;
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    li {
+        font-size: 16px;
+    }
+}
+@media (max-width: 600px) {
+    .imagem img {
+        width: 60px;
+        height: 60px;
+    }
+}
+@media (max-width: 600px) {
+    h2 {
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+}
+
+/* Projeto */
+
+.btn-primary {
+    color: white;
+    border-radius: 8px;
+    width: 100px;
+    height: 20px;
+    display: flex;              /* ativa o flex */
+    justify-content: center;    /* centraliza horizontal */
+    align-items: center;        /* centraliza vertical */
+}
+/* container que mantém os botões no final */
+.area-botoes {
+   display: flex;
+    justify-content: flex-end;   /* joga os botões para a direita */
+    align-items: flex-end;       /* joga para o final vertical do header */
+    height: 100px;               /* altura do header (ajuste como quiser) */
+    padding: 10px;
+}
+header{
+    text-align: end;
+}
+.nav-link{
+    color: #ffffff;
+}
+nav {
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+}
+h1{
+   font-size: 15px;
+    font-weight: bold;
+     color: white;
+    -webkit-text-stroke: 0.5px rgb(255, 255, 255); /* contorno mais grosso */
+}
+h2{
+    color: white;
+    font-size: 15px;
+    font-family: Inder, sans-serif;
+}
+.texto{
+    margin-top: 20px;
+    padding: 50px;
+    width: 70%;   /* ocupa metade da tela na horizontal */
+    text-align: justify;
+}
+.foto{
+     width: 50%;   /* ocupa metade da tela na horizontal */
+    margin-top: 75px;
+}
+.sobreMim{
+    display: flex;        /* coloca as divs lado a lado */
+    gap: 20px;            /* espaço entre elas (opcional) */
+}
+h3{
+    color: white;
+    text-align: center;
+     font-family: Inknut Antiqua, serif;
+     font-weight: bold;
+     color: white;
+    -webkit-text-stroke: 0.5px rgb(255, 255, 255); /* contorno mais grosso */
+}
+.imagem {
+  display: flex;
+  flex-wrap: wrap; /* Caso queira que quebrem linha se faltar espaço */
+  gap: 15px;       /* Espaço entre as imagens */
+  justify-content: center; /* Centraliza tudo */
+}
+
+.imagem img {
+  width: 80px;   /* tamanho igual para todas */
+  height: 80px;  /* mantém tudo uniforme */
+  object-fit: contain; /* evita distorcer */
+}
+footer{
+    text-align: center;
+    color: white;
+    margin-top: 75px;
+    margin-bottom: 20px;
+}
+.projetos {
+    display: flex;
+    flex-wrap: wrap; /* permite quebrar linha */
+    gap: 20px;       /* espaçamento entre as divs */
+    background: #050016;
+    padding: 50px;
+    font-size: 50px;
+     font-family: Inknut Antiqua, serif;
+}
+
+.caixa {
+    width: 250px;
+    height: 150px;
+    background: #4D0B0B;
+    border-radius: 8px;
+    overflow: hidden; /* importante pra animação não sair da caixa */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caixa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.caixa:hover {
+    transform: scale(1.05); /* aumenta levemente */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.caixa:hover img {
+    transform: scale(1.1); /* zoom na imagem */
+    filter: brightness(0.8); /* escurece levemente */
+}
+
+.caixa {
+    position: relative;
+}
+
+.caixa a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-size: 20px;
+}
+
+.caixa:hover .overlay {
+    opacity: 1;
+}
+
+.foto1{
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+}
+li{
+    font-family: Inknut Antiqua, serif;
+    font-size: 20px;
+}
+
+
+
+.area-botoes {
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+.btn {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(45deg, #6a00ff, #00c3ff);
+    padding: 10px 20px; /* menor */
+    border-radius: 8px;
+    font-size: 14px; /* menor */
+    font-weight: bold;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover principal */
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Efeito de brilho passando */
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.4),
+        transparent
+    );
+    transition: 0.5s;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:nth-child(1) {
+    background: linear-gradient(45deg, #333, #000000); /* GitHub */
+}
+
+.btn:nth-child(2) {
+    background: linear-gradient(45deg, #0077b5, #00a0dc); /* LinkedIn */
+}
