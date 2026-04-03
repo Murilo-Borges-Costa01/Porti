@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/Sobre mim.html"
+  to = "/index.html"
+  status = 301
+
+[[redirects]]
+  from = "/Sobre%20mim.html"
+  to = "/index.html"
+  status = 301
