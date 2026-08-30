@@ -1,156 +1,243 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Projetos</title>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projetos — Murilo Borges Costa</title>
+  <meta name="description" content="Projetos desenvolvidos por Murilo Borges Costa com HTML, CSS, JavaScript e Node.js: calculadoras, jogos, controle financeiro e mais.">
+  <meta name="theme-color" content="#050016">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="css.css">
-    <link rel="icon" type="image/png" href="./imagens/Logotipo%20Monograma%20Nail%20Designer%20com%20estrela%20preto%20e%20branco.png">
-  </head>
-  <body>
-    <header class="area-botoes">
-      <a href="https://github.com/Murilo-Borges-Costa01" target="_blank" class="btn">
-        GitHub
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projetos — Murilo Borges Costa">
+  <meta property="og:description" content="Conheça os projetos de desenvolvimento web de Murilo Borges Costa.">
+  <meta property="og:image" content="./imagens/eu.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css.css">
+  <link rel="icon" type="image/png" href="./imagens/Logotipo%20Monograma%20Nail%20Designer%20com%20estrela%20preto%20e%20branco.png">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        murilo<small>.dev</small>
       </a>
 
-      <a href="https://www.linkedin.com/in/murilo-borges-0207092a2" target="_blank" class="btn">
-        LinkedIn
-      </a>
-    </header>
+      <nav class="mainnav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="./index.html">Sobre mim</a></li>
+          <li><a href="./Projetos.html" aria-current="page">Projetos</a></li>
+          <li><a href="./Certificados.html">Certificados</a></li>
+        </ul>
+      </nav>
 
-    <nav>
-      <ul class="nav nav-underline">
-        <li class="nav-item">
-          <a class="nav-link" aria-current="page" href="./index.html">Sobre mim</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./Projetos.html">Projetos</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./Certificados.html">Certificados</a>
-        </li>
-      </ul>
-    </nav>
-
-     <div class="projetos">
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/signo.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda: Sistema interativo que identifica automaticamente o signo do usuário a partir do nome e data de nascimento. Desenvolvido com HTML, CSS e JavaScript, com foco em lógica de programação e manipulação de dados no front-end.</p>
-      </div>
-
-    <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/meu-cardapio.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Minha mãe tinha um problema: ter que pensar todos os dias no que fazer para o almoço. Pensando nisso, desenvolvi um cardápio digital onde é possível adicionar diferentes pratos, facilitando a escolha e evitando a dúvida diária do “o que vou fazer hoje?”. Assim, consigo tornar a rotina mais prática e ajudar a economizar tempo no dia a dia. Projeto desenvolvido com HTML, CSS e JavaScript.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/seu-nivel-social.mp4" type="video/mp4">
-           
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Ao longo da minha trajetória pessoal, acadêmica e profissional, sempre me questionei se estou “atrasado”. Com isso em mente, desenvolvi esse sistema como uma forma de satirizar esse pensamento comum entre jovens. Os resultados não devem ser levados ao pé da letra, já que se baseiam em dados simplificados para um tema complexo — mas foi um projeto leve, reflexivo e muito divertido de desenvolver. Criado com HTML, CSS e JavaScript.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/controle-pagamentos.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Meu pai tinha dificuldades para gerenciar os pagamentos das mensalidades do estacionamento que ele administra, dependendo bastante de planilhas no Excel. Pensando nisso, desenvolvi um sistema completo para otimizar esse controle, trazendo mais organização, praticidade e eficiência para o dia a dia. Projeto desenvolvido com Node.js, Express, Sequelize, MySQL2, SQLite3, Supabase, CORS, dotenv, Nodemon, HTML5, CSS3 e JavaScript Vanilla.
-</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/cebola-junj.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Jogo interativo onde o personagem Cebolinha, da Turma da Mônica, precisa pular obstáculos para não perder. Desenvolvido com HTML, CSS e JavaScript, com foco em lógica de jogo, animações e interatividade no front-end.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/Controle%20de%20gastos.mp4" type="video/mp4">
-           
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda: Sistema de controle financeiro onde o usuário pode adicionar despesas e entradas para organizar melhor suas finanças, além de acessar relatórios detalhados dos seus custos. Desenvolvido com HTML, CSS e JavaScript, com foco em manipulação de dados e organização de informações no front-end.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/financas-home.mp4" type="video/mp4">
-           
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Versão otimizada para dispositivos móveis de um sistema de controle financeiro, onde o usuário pode adicionar despesas e entradas para organizar melhor suas finanças, além de acessar relatórios detalhados dos seus custos. Desenvolvido com HTML, CSS e JavaScript, com foco em responsividade e experiência do usuário.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/imc.mp4" type="video/mp4">
-           
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda: Sistema onde o usuário informa sua altura e peso, e a calculadora retorna automaticamente o IMC. Desenvolvido com HTML, CSS e JavaScript, com foco em lógica de cálculo e interação com o usuário.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/calculadora.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Sistema que simula uma calculadora funcional, permitindo realizar operações matemáticas básicas de forma interativa. Desenvolvido com HTML, CSS e JavaScript, com foco em lógica de programação e manipulação de eventos.</p>
-      </div>
-
-      <div class="projeto-card">
-        <div class="caixa">
-          <video controls preload="metadata">
-            <source src="./video/flashcard.mp4" type="video/mp4">
-           
-          </video>
-        </div>
-        <p class="legenda-projeto">Legenda:Sempre quis melhorar meu inglês e cheguei à conclusão de que uma das melhores formas seria “gravar” o máximo de palavras possível, tornando a língua mais familiar para mim. A partir disso, desenvolvi esse sistema com esse objetivo. Projeto criado com HTML, CSS e JavaScript.</p>
+      <div class="social-links">
+        <a href="https://github.com/Murilo-Borges-Costa01" target="_blank" rel="noopener" class="btn" aria-label="Perfil no GitHub (abre em nova aba)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.79 1.08.79 2.17v3.22c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/murilo-borges-0207092a2" target="_blank" rel="noopener" class="btn" aria-label="Perfil no LinkedIn (abre em nova aba)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          LinkedIn
+        </a>
       </div>
     </div>
+  </header>
 
-    <footer>
-      <h3>Ferramentas e Tecnologias</h3>
-      <div class="imagem">
-        <img src="./imagens/download-removebg-preview%20(1).png" alt="">
-        <img src="./imagens/html,css,js.png" alt="">
-        <img src="./imagens/git_laranja.png" alt="">
-        <img src="./imagens/canva.png" alt="">
-        <img src="./imagens/pacote%20ofice.png" alt="" style="width: 100px; height: 100px;">
-        <img src="./imagens/capcut-logo-png-white-removebg-preview.png" alt="" style="width: 100px; height: 100px;">
-        <img src="./imagens/Google-Ads-Logo-PNG-Photo-1-removebg-preview.png" alt="" style="width: 100px; height: 100px;">
-        <img src="./imagens/figma.png" alt="" style="width: 100px; height: 100px;">
+  <main id="conteudo">
+    <section class="page-header wrap">
+      <span class="eyebrow">projetos</span>
+      <h1 class="section-title">O que eu já construí</h1>
+      <p class="lede">Uma seleção de projetos pessoais, muitos deles nascidos de problemas reais da minha família e amigos — do front-end puro a sistemas com backend completo.</p>
+    </section>
+
+    <section class="projetos-section wrap">
+      <div class="projetos-grid">
+
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Talentos SENAI">
+              <source src="./video/SENAI.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Talentos SENAI</h2>
+            <p class="projeto-desc">
+
+Uma plataforma desenvolvida para conectar talentos e oportunidades**, facilitando a descoberta de alunos, suas habilidades e potenciais profissionais. O projeto busca aproximar **estudantes e empresas, tornando o processo de identificação e valorização de talentos mais simples, organizado e eficiente. (Esta em emplementação no SENAI Beira Mar - Vitoria - ES).
+</p>
+            <div class="projeto-tags"><span>Node.js</span><span>Express</span><span>MySQL</span><span>Sequelize</span><span>Supabase</span></div>
+          </div>
+        </article>
+
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Descubra seu Signo">
+              <source src="./video/signo.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Descubra seu Signo</h2>
+            <p class="projeto-desc">Sistema interativo que identifica automaticamente o signo do usuário a partir do nome e data de nascimento, com foco em lógica de programação e manipulação de dados no front-end.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Cardápio Digital">
+              <source src="./video/meu-cardapio.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Cardápio Digital</h2>
+            <p class="projeto-desc">Minha mãe tinha que pensar todo dia no que fazer para o almoço. Criei um cardápio digital onde é possível cadastrar diferentes pratos, facilitando a escolha e economizando tempo na rotina.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Seu Nível Social">
+              <source src="./video/seu-nivel-social.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Seu Nível Social</h2>
+            <p class="projeto-desc">Projeto leve e reflexivo que satiriza a sensação comum entre jovens de estar "atrasado" na vida. Os resultados são simplificados de propósito — não devem ser levados ao pé da letra.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Controle de Pagamentos">
+              <source src="./video/controle-pagamentos.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Controle de Pagamentos</h2>
+            <p class="projeto-desc">Meu pai tinha dificuldade para gerenciar os pagamentos das mensalidades do estacionamento que administra, dependendo de planilhas. Criei um sistema completo para organizar esse controle.</p>
+            <div class="projeto-tags"><span>Node.js</span><span>Express</span><span>MySQL</span><span>Sequelize</span><span>Supabase</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do jogo Cebolinha Runner">
+              <source src="./video/cebola-junj.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Cebolinha Runner</h2>
+            <p class="projeto-desc">Jogo interativo onde o personagem Cebolinha, da Turma da Mônica, precisa pular obstáculos para não perder. Foco em lógica de jogo, animações e interatividade no front-end.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+         <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Gestão de Vendas">
+              <source src="./video/ejuvv — Desafio.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Gestão de Vendas</h2>
+            <p class="projeto-desc">
+Desenvolvi um web aplicativo para solucionar uma necessidade da minha equipe durante o Desafio EJUVV que era arrecadar uma certa quantia de dinheiro e para isso precisavamos ter um maior controle sobre gastos, ganhos e o progresso da meta.
+
+A plataforma permite acompanhar quanto foi arrecadado, quanto foi gasto, quanto falta para atingir a meta, além de identificar os produtos e vendedores com melhor desempenho e os locais onde tivemos mais vendas.
+</p>
+            <div class="projeto-tags"><span>Node.js</span><span>Express</span><span>MySQL</span><span>Sequelize</span><span>Supabase</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Finanças Mobile">
+              <source src="./video/financas-home.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Finanças Mobile</h2>
+            <p class="projeto-desc">Versão otimizada para dispositivos móveis do controle financeiro, com foco em responsividade e experiência do usuário em telas pequenas.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração da Calculadora de IMC">
+              <source src="./video/imc.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Calculadora de IMC</h2>
+            <p class="projeto-desc">O usuário informa altura e peso e a calculadora retorna automaticamente o IMC, com foco em lógica de cálculo e interação com o usuário.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração da Calculadora">
+              <source src="./video/calculadora.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Calculadora</h2>
+            <p class="projeto-desc">Simula uma calculadora funcional, permitindo realizar operações matemáticas básicas de forma interativa, com foco em manipulação de eventos.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="projeto-card">
+          <div class="caixa">
+            <video controls preload="metadata" aria-label="Demonstração do projeto Flashcards de Inglês">
+              <source src="./video/flashcard.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="projeto-body">
+            <h2 class="projeto-title">Flashcards de Inglês</h2>
+            <p class="projeto-desc">Sempre quis melhorar meu inglês, e "gravar" o máximo de palavras possível me pareceu o melhor caminho. Criei esse sistema de flashcards com esse objetivo.</p>
+            <div class="projeto-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
       </div>
-    </footer>
+    </section>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+    <section class="tools-section wrap" aria-labelledby="ferramentas-titulo">
+      <h3 id="ferramentas-titulo" class="section-title">Ferramentas e Tecnologias</h3>
+      <div class="tools-grid">
+        <div class="tool-chip"><img src="./imagens/download-removebg-preview%20(1).png" alt="" loading="lazy"><span>Icon set</span></div>
+        <div class="tool-chip"><img src="./imagens/html,css,js.png" alt="" loading="lazy"><span>HTML/CSS/JS</span></div>
+        <div class="tool-chip"><img src="./imagens/git_laranja.png" alt="" loading="lazy"><span>Git</span></div>
+        <div class="tool-chip"><img src="./imagens/canva.png" alt="" loading="lazy"><span>Canva</span></div>
+        <div class="tool-chip"><img src="./imagens/pacote%20ofice.png" alt="" loading="lazy"><span>MS Office</span></div>
+        <div class="tool-chip"><img src="./imagens/capcut-logo-png-white-removebg-preview.png" alt="" loading="lazy"><span>CapCut</span></div>
+        <div class="tool-chip"><img src="./imagens/Google-Ads-Logo-PNG-Photo-1-removebg-preview.png" alt="" loading="lazy"><span>Google Ads</span></div>
+        <div class="tool-chip"><img src="./imagens/figma.png" alt="" loading="lazy"><span>Figma</span></div>
+        <div class="tool-chip"><img src="./imagens/supabase.webp" alt="" loading="lazy"><span>Supabase</span></div>
+        <div class="tool-chip"><img src="./imagens/mysql.png" alt="" loading="lazy"><span>MySQL</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">© <span id="ano"></span> Murilo Borges Costa — feito com HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
 </html>

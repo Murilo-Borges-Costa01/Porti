@@ -1,72 +1,139 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sobre mim</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="css.css">
-    <link rel="icon" type="image/png" href="./imagens/Logotipo%20Monograma%20Nail%20Designer%20com%20estrela%20preto%20e%20branco.png">
-  </head>
-  <body>
-   <header class="area-botoes">
-    <a href="https://github.com/Murilo-Borges-Costa01" target="_blank" class="btn">
-        GitHub
-    </a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Murilo Borges Costa — Desenvolvedor Full Stack</title>
+  <meta name="description" content="Portfólio de Murilo Borges Costa, estudante de Engenharia de Computação e desenvolvedor Full Stack. Projetos em HTML, CSS, JavaScript e Node.js.">
+  <meta name="author" content="Murilo Borges Costa">
+  <meta name="theme-color" content="#050016">
 
-    <a href="https://www.linkedin.com/in/murilo-borges-0207092a2" target="_blank" class="btn">
-        LinkedIn
-    </a>
-</header>
-  <nav>
-    <ul class="nav nav-underline">
-  <li class="nav-item">
-    <a class="nav-link" aria-current="page" href="./index.html">Sobre mim</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="./Projetos.html">Projetos</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="./Certificados.html">Certificados</a>
-  </li>
-</ul>
-</nav>
-<div class="sobreMim">
-  <div class="texto">
-<h2>
- Meu nome é Murilo Borges Costa, tenho 18 anos e sou estudante de Engenharia de Computação pela UVV, com formação em desenvolvimento Full Stack pelo SENAI e Web Desing pela Microlins.
-<br>
-Trabalho com HTML5, CSS, JavaScript e Git, além de ter conhecimentos em backend, desenvolvendo aplicações completas e funcionais. Também possuo experiência com edição de conteúdo e marketing digital, o que me permite criar soluções com visão estratégica.
-<br>
-Sou proativo, comunicativo e focado em resultados. Já atuei como monitor voluntário, auxiliando colegas e exercendo liderança na resolução de problemas.
-<br>
-Busco constantemente evoluir e entregar soluções eficientes, com qualidade e propósito.
-<br>
-Se você procura alguém que realmente executa, aprende rápido e entrega valor de verdade, estou pronto para contribuir com o seu projeto ou equipe.
-</h2>
-</div>
-<div class="foto">
-  <img src="./imagens/eu.jpeg" alt="" class="foto1">
-</div>
-</div>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Murilo Borges Costa — Desenvolvedor Full Stack">
+  <meta property="og:description" content="Estudante de Engenharia de Computação e desenvolvedor Full Stack. Confira meus projetos, certificados e tecnologias.">
+  <meta property="og:image" content="./imagens/eu.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 
-<footer>
-<h3>Ferramentas e Tecnologias</h3>
-<div class="imagem">
-  <img src="./imagens/download-removebg-preview%20(1).png" alt="">
-  <img src="./imagens/html,css,js.png" alt="">
-  <img src="./imagens/git_laranja.png" alt="">
-  <img src="./imagens/canva.png" alt="">
-  <img src="./imagens/pacote%20ofice.png" alt="" style="width: 100px; height: 100px;">
-  <img src="./imagens/capcut-logo-png-white-removebg-preview.png" alt="" style="width: 100px; height: 100px;">
-  <img src="./imagens/Google-Ads-Logo-PNG-Photo-1-removebg-preview.png" alt="" style="width: 100px; height: 100px;">
-  <img src="./imagens/figma.png" alt="" style="width: 100px; height: 100px;">
-</div>
+  <link rel="stylesheet" href="css.css">
+  <link rel="icon" type="image/png" href="./imagens/Logotipo%20Monograma%20Nail%20Designer%20com%20estrela%20preto%20e%20branco.png">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-</footer>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        murilo<small>.dev</small>
+      </a>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+      <nav class="mainnav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="./index.html" aria-current="page">Sobre mim</a></li>
+          <li><a href="./Projetos.html">Projetos</a></li>
+          <li><a href="./Certificados.html">Certificados</a></li>
+        </ul>
+      </nav>
+
+      <div class="social-links">
+        <a href="https://github.com/Murilo-Borges-Costa01" target="_blank" rel="noopener" class="btn" aria-label="Perfil no GitHub (abre em nova aba)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.79 1.08.79 2.17v3.22c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/murilo-borges-0207092a2" target="_blank" rel="noopener" class="btn" aria-label="Perfil no LinkedIn (abre em nova aba)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-title">Murilo-Borges-Costa</span>
+            </div>
+            <div class="terminal-body">
+              <p class="line"><span class="prompt">Murilo-Borges-Costa</span> <span class="cmd">~$ whoami</span></p>
+              <h1 class="terminal-name">Murilo Borges Costa</h1>
+              <p class="terminal-role">Estudante de Engenharia de Computação &amp; Desenvolvedor Full Stack<span class="cursor" aria-hidden="true"></span></p>
+              <div class="hero-actions">
+                <a href="./Projetos.html" class="btn btn-primary">Ver projetos</a>
+                <a href="./Certificados.html" class="btn">Ver certificados</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="hero-photo">
+            <img src="./imagens/eu.jpeg" alt="Foto de Murilo Borges Costa">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section wrap" aria-labelledby="sobre-titulo">
+      <span class="eyebrow">sobre-mim</span>
+      <h2 id="sobre-titulo" class="section-title">Quem eu sou</h2>
+      <div class="about-body">
+        <p>Tenho 18 anos e sou estudante de <strong>Engenharia de Computação</strong> pela UVV, com formação em desenvolvimento <strong>Full Stack</strong> pelo SENAI e Web Design pela Microlins.</p>
+        <p>Trabalho com <strong>HTML5, CSS, JavaScript e Git</strong>, além de ter conhecimentos em backend, desenvolvendo aplicações completas e funcionais. Também possuo experiência com edição de conteúdo e marketing digital, o que me permite criar soluções com visão estratégica.</p>
+        <p>Sou proativo, comunicativo e focado em resultados. Já atuei como monitor voluntário, auxiliando colegas e exercendo liderança na resolução de problemas.</p>
+        <p>Busco constantemente evoluir e entregar soluções eficientes, com qualidade e propósito. Se você procura alguém que realmente executa, aprende rápido e entrega valor de verdade, estou pronto para contribuir com o seu projeto ou equipe.</p>
+      </div>
+    </section>
+
+    <section class="skills-section wrap" aria-labelledby="skills-titulo">
+      <span class="eyebrow">stack</span>
+      <h2 id="skills-titulo" class="section-title">Tecnologias que uso</h2>
+      <div class="tag-cloud">
+        <span class="tag tag-accent">HTML5</span>
+        <span class="tag tag-accent">CSS3</span>
+        <span class="tag tag-accent">JavaScript</span>
+        <span class="tag tag-accent">Git &amp; GitHub</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Sequelize</span>
+        <span class="tag">Supabase</span>
+        <span class="tag">Bootstrap</span>
+        <span class="tag">Figma</span>
+      </div>
+    </section>
+
+    <section class="tools-section wrap" aria-labelledby="ferramentas-titulo">
+      <h3 id="ferramentas-titulo" class="section-title">Ferramentas e Tecnologias</h3>
+      <div class="tools-grid">
+        <div class="tool-chip"><img src="./imagens/download-removebg-preview%20(1).png" alt="" loading="lazy"><span>Icon set</span></div>
+        <div class="tool-chip"><img src="./imagens/html,css,js.png" alt="" loading="lazy"><span>HTML/CSS/JS</span></div>
+        <div class="tool-chip"><img src="./imagens/git_laranja.png" alt="" loading="lazy"><span>Git</span></div>
+        <div class="tool-chip"><img src="./imagens/canva.png" alt="" loading="lazy"><span>Canva</span></div>
+        <div class="tool-chip"><img src="./imagens/pacote%20ofice.png" alt="" loading="lazy"><span>MS Office</span></div>
+        <div class="tool-chip"><img src="./imagens/capcut-logo-png-white-removebg-preview.png" alt="" loading="lazy"><span>CapCut</span></div>
+        <div class="tool-chip"><img src="./imagens/Google-Ads-Logo-PNG-Photo-1-removebg-preview.png" alt="" loading="lazy"><span>Google Ads</span></div>
+        <div class="tool-chip"><img src="./imagens/figma.png" alt="" loading="lazy"><span>Figma</span></div>
+        <div class="tool-chip"><img src="./imagens/supabase.webp" alt="" loading="lazy"><span>Supabase</span></div>
+        <div class="tool-chip"><img src="./imagens/mysql.png" alt="" loading="lazy"><span>MySQL</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">© <span id="ano"></span> Murilo Borges Costa — feito com HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
 </html>
